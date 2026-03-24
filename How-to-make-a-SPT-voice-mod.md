@@ -1,7 +1,7 @@
 ## Requirements
 - Unity Hub
 - Unity Version 2019.4.39f1
-- Visual Studio
+- Visual Studio (I'm using 2022)
 - Voice Lines
 
 ## Unity Setup
