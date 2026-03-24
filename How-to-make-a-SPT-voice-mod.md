@@ -1,6 +1,6 @@
 ## Requirements
 - Unity Hub
-- Unity Version 2019.4.39f1
+- Unity Version 2022.3.43f1
 - Visual Studio (I'm using 2022)
 - Voice Lines
 
@@ -97,7 +97,7 @@ bundles.json: change "Hunk" to your voice name and fix the bundle name.
 
 ```
 
-JellyVocies.json: change "Hunk" to your voice name and fix the bundle name. The number part needs to be changed a bit so you don't overlap voices. I just change my numbers a little bit like making "fad" → "ebc" or "257" → "742".
+JellyVocies.json: change "Hunk" to your voice name and fix the bundle name. Go to this website and have it generate a NEW UNIQUE mongoid https://nddapp.com/object-id-generator.html. Now take that and replace the "690de7656fad179852fba257" with it.
 ```json
 {
   "690de7656fad179852fba257": {
