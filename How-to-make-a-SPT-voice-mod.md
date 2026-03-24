@@ -33,7 +33,7 @@ Now for the tag bank you need to set a trigger, add a spread group, add a clip, 
 
 [[https://github.com/AvienReactor/JellyVoices/blob/main/ExampleImages/Pasted image 20260324001906.png]]
 
-You will then plug your audio into the clip section and that's it for voice setup. You can now add any other tag banks with different triggers for all your other audio using this example and try different values to experiment. Two interesting areas are Mask and Chain Event event. Mask can help different play voice lines based on the situation. Chain Event event it like a additional trigger, I use it for the Tag Banks (Hurt Light & Hurt Medium). I set their chain event to **OnAgony** so when your running on a broken leg it plays the Hurt Light and Hurt Medium voice lines.
+You will then plug your audio into the clip section and that's it for voice setup. You can now add any other tag banks with different triggers for all your other audio using this example and try different values to experiment. Two interesting areas are Mask and Chain Event event. Mask can help different play voice lines based on the situation. Chain Event event is like a additional trigger, I use it for the Tag Banks (Hurt Light & Hurt Medium). I set their chain event to **OnAgony** so when your running on a broken leg it plays the Hurt Light and Hurt Medium voice lines.
 
 ### Asset Bundle
 Now that the audio and voice is complete, you need to make them asset bundles. For this go back to the **Voices** folder and select **name_audio**. Within the Inspector window at the bottom you should see AssetBundle:
